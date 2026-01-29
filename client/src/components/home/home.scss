@@ -1,0 +1,81 @@
+.main {
+    width: 100%;
+}
+
+.company-offers {
+    margin: 100px auto;
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    align-items: center;
+
+    .boxes {
+        img {
+            width: 20%;
+        }
+
+        h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin: 13px 0px;
+        }
+
+        p {
+            font-size: 1rem;
+            color: rgb(148, 148, 148);
+        }
+    }
+}
+
+.men-products {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    .items {
+        width: 18%;
+
+    }
+}
+
+.title-des {
+    text-align: center;
+    margin-top: 100px;
+
+    h1 {
+        font-size: 1.7rem;
+        color: rgb(170, 171, 172);
+        text-transform: uppercase;
+        margin: 10px 0px;
+        text-align: center;
+
+    }
+
+    p {
+        color: rgba(0, 0, 0, 0.486);
+        font-size: 1.1rem;
+        margin: 10px auto;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .company-offers {
+        flex-direction: column;
+
+        .boxes {
+            margin: 30px auto;
+        }
+    }
+
+    .men-products {
+        flex-direction: column;
+
+        .items {
+            width: 90%;
+        }
+    }
+
+
+}

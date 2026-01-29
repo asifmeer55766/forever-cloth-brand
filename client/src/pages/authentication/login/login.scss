@@ -1,0 +1,66 @@
+.signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 30%;
+
+    margin: 77px auto;
+
+
+    h1 {
+        font-weight: 400;
+        font-size: 2.2rem;
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+    form {
+        width: 100%;
+
+        input {
+            display: block;
+            margin: 18px auto;
+            width: 100%;
+            padding: 12px;
+            font-size: 1.05rem;
+            border: 1px solid rgb(189, 189, 189);
+            outline: none;
+        }
+
+        .forget-password {
+            display: flex;
+            justify-content: space-between;
+            padding: 0px 4px;
+
+            a {
+                display: block;
+                text-decoration: none;
+                color: rgb(112, 112, 112);
+                text-transform: capitalize;
+
+            }
+
+
+        }
+
+        button {
+            padding: 10px 28px;
+            border: none;
+            outline: none;
+            background-color: black;
+            color: white;
+            font-size: 1rem;
+            text-transform: capitalize;
+            display: block;
+            margin: 70px auto 0px auto;
+            cursor: pointer;
+        }
+    }
+}
+
+@media screen and (max-width:768px) {
+
+    .signup-container {
+        width: 90%;
+    }
+}

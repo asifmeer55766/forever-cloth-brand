@@ -1,0 +1,28 @@
+@media (max-width: 768px) {
+    header {
+        border: none;
+
+    }
+
+    .choose-container {
+        flex-direction: column;
+    }
+
+    .contents {
+        width: 100%;
+    }
+
+    .about-container {
+        flex-direction: column;
+        padding: 20px;
+
+        .left-about-img,
+        .right-about-content {
+            width: 100%;
+        }
+
+        .left-about-img {
+            margin-bottom: 20px;
+        }
+    }
+}

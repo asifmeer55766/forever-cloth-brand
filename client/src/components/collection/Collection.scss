@@ -1,0 +1,73 @@
+h3 {
+
+    text-transform: uppercase;
+    font-weight: 400;
+    margin: 20px 0px;
+
+
+}
+
+.collection-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    width: 90%;
+    margin: 0px auto;
+
+    .left-filters {
+        width: 20%;
+        padding: 12px;
+
+        h3 {
+
+            text-transform: uppercase;
+            font-weight: 400;
+            margin: 10px 0px;
+
+
+        }
+
+        .filters {
+            border: 1px solid rgba(138, 138, 138, 0.514);
+            padding: 10px;
+
+            margin: 20px 0px;
+
+            h4 {
+                font-size: 1.1rem;
+                text-transform: capitalize;
+                font-weight: 400;
+                margin: 10px 0px;
+            }
+
+            input {
+                font-weight: 400;
+                margin: 8px 5px 8px 0px;
+            }
+
+            label {
+                color: rgb(109, 109, 109);
+            }
+        }
+    }
+
+    .right-products {
+        width: 80%;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .collection-container {
+        flex-direction: column;
+
+        .left-filters {
+            width: 90%;
+            margin: 10px auto;
+        }
+
+        .right-products {
+            width: 90%;
+            margin: 10px auto;
+        }
+    }
+}

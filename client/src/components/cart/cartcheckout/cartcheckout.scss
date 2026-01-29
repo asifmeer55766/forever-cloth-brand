@@ -1,0 +1,46 @@
+.cart-checkout {
+    width: 35%;
+
+    h1 {
+        text-transform: uppercase;
+        font-size: 1.4rem;
+        margin: 0px;
+    }
+
+    .items-fileds {
+        display: flex;
+        justify-content: space-between;
+        margin: 20px 0px;
+
+        p {
+            text-transform: capitalize;
+            color: rgb(59, 59, 59);
+        }
+
+        .total {
+            font-weight: bold;
+        }
+    }
+
+    button {
+        font-size: 1rem;
+        padding: 14px 28px;
+        border: 1px solid black;
+        color: white;
+        background-color: black;
+        text-transform: uppercase;
+        cursor: pointer;
+
+    }
+}
+
+@media screen and (max-width:768px) {
+    .cart-checkout {
+        width: 100%;
+
+        button {
+            width: 100%;
+        }
+    }
+
+}

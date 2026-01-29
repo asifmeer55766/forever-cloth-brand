@@ -1,0 +1,58 @@
+.slides {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    width: 85% !important;
+    margin: 40px auto 10px auto;
+    border: 1px solid rgb(159, 159, 159);
+
+
+    .left-contant {
+        margin: 0px 0px 0px 50px;
+        width: 45%;
+
+        h5 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin: 15px 0px;
+        }
+
+        h1 {
+            font-size: 3.6rem;
+            font-family: "Encode Sans Condensed", sans-serif;
+            font-weight: 400;
+        }
+    }
+
+    .right-img {
+        width: 45%;
+
+        img {
+            width: 100%;
+        }
+    }
+}
+
+@media screen and (max-width:768px) {
+    .slides {
+        flex-direction: column-reverse;
+        justify-content: center;
+        width: 90% !important;
+        margin: 40px auto !important;
+
+        .left-contant {
+            margin: 0px 0px 0px 50px;
+            width: 100%;
+
+            h1 {
+                font-size: 1.8rem;
+                font-weight: 700;
+            }
+        }
+
+        .right-img {
+            width: 100%;
+        }
+    }
+
+}

@@ -1,0 +1,29 @@
+.admin-layout {
+    display: flex;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    transition: margin-left 0.3s ease;
+}
+
+.main-content.expanded {
+    margin-left: 240px; // Sidebar open width
+}
+
+.main-content.collapsed {
+    margin-left: 60px; // Sidebar collapsed width
+}
+
+.global-toggle {
+    position: fixed;
+    top: 76px;
+    left: 21px;
+    z-index: 2000;
+    background-color: black;
+    padding: 8px;
+    color: white;
+    cursor: pointer;
+
+}

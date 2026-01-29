@@ -1,0 +1,44 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# dotenv environment variables file
+.env
+.env.test
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage and build artifacts
+lib-cov
+coverage
+.nyc_output
+.grunt
+build/Release
+.cache
+.parcel-cache
+dist/
+
+# Editor/OS-specific files
+.DS_Store # macOS system files
+Thumbs.db # Windows system files
+.vscode/ # VS Code editor configuration

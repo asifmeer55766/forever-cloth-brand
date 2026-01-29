@@ -1,0 +1,16 @@
+:root {
+
+  font-family: "Encode Sans Condensed", sans-serif;
+}
+
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+
+}
+
+body {
+  overflow-x: hidden;
+  padding-top: 10vh;
+}

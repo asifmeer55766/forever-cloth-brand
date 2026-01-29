@@ -1,0 +1,33 @@
+/* src/components/Loader.scss */
+
+.loader-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    text-align: center;
+}
+
+.spinner {
+    width: 30px;
+    height: 30px;
+    border: 5px solid #ddd;
+    border-top: 5px solid #21232c;
+    /* main color */
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 15px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.loader-wrapper p {
+    font-size: 16px;
+    color: #101222;
+    font-weight: 500;
+}

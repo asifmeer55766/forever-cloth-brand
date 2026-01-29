@@ -1,0 +1,150 @@
+.product-details-container {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    gap: 30px;
+    width: 80%;
+
+    margin: 26px auto;
+
+    .left-product-image {
+        width: 40%;
+
+        img {
+            width: 100%;
+        }
+    }
+
+    .right-product-details {
+        width: 60%;
+
+        h3 {
+            font-weight: 600;
+            font-size: 1.3rem;
+            text-transform: capitalize;
+
+        }
+
+        .stars {
+            margin: 10px 0px;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin: 20px 0px;
+        }
+
+        .short-desc {
+            font-size: 0.9rem;
+            font-weight: 600;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color: rgba(97, 96, 96, 0.623);
+            margin: 20px 0px;
+            width: 70%;
+        }
+
+        span {
+            text-transform: capitalize;
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin: 8px 0px;
+            display: block;
+        }
+
+        .size-buttons {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            button {
+                display: block;
+                padding: 10px 18px;
+                border: 1px solid rgba(180, 180, 180, 0.767);
+                outline: none;
+                font-size: .9rem;
+                font-weight: 600;
+                cursor: pointer;
+            }
+        }
+
+        .add-to-cart {
+            margin: 25px 0px;
+            padding: 12px 28px;
+            border: 1px solid black;
+            outline: none;
+            background-color: black;
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            text-transform: capitalize;
+
+        }
+
+        .terms {
+            font-size: .8rem;
+            width: 60%;
+            color: rgba(46, 44, 44, 0.596);
+            font-style: italic;
+        }
+
+    }
+}
+
+.descriptions {
+    width: 90%;
+    margin: 50px auto;
+
+    span {
+        font-weight: 600;
+        text-transform: capitalize;
+        padding: 10px 5px;
+        margin: 10px 0px;
+        display: block;
+        border: .6px solid rgb(156, 156, 156);
+        width: fit-content;
+    }
+
+    p {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        color: rgb(62, 62, 63);
+        line-height: 1.6;
+        width: 90%;
+        padding: 12px;
+        border: 1px solid rgb(212, 212, 212);
+    }
+}
+
+h1 {
+    margin: 20px auto;
+    text-align: center;
+    text-transform: uppercase;
+    color: rgb(75, 75, 75);
+}
+
+.related-products {
+    width: 80%;
+    margin: 0px auto;
+}
+
+@media screen and (max-width:768px) {
+
+    .product-details-container {
+        flex-direction: column;
+        width: 90%;
+
+        .left-product-image {
+            width: 100%;
+        }
+
+        .right-product-details {
+            width: 100%;
+        }
+    }
+
+    .descriptions {
+        p {
+            width: 100%;
+        }
+    }
+}

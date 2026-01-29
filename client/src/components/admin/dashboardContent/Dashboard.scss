@@ -1,0 +1,41 @@
+.dashboard-content {
+    margin-left: 10px;
+    padding: 20px;
+    transition: margin-left 0.3s;
+}
+
+.card-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    flex: 1;
+    min-width: 200px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+
+    .circle {
+        background-color: red;
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+    }
+
+    .cir1 {
+        background-color: rgb(255, 251, 0);
+    }
+
+    .cir2 {
+        background-color: rgb(255, 174, 0);
+    }
+
+    .cir4 {
+        background-color: green;
+    }
+}

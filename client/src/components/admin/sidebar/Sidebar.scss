@@ -1,0 +1,66 @@
+.sidebar {
+    position: fixed;
+    height: 100vh;
+    background: #fff;
+    border-right: 1px solid #ddd;
+    transition: width 0.3s ease;
+    overflow: hidden;
+}
+
+.sidebar.open {
+    width: 240px;
+    // position: absolute;
+}
+
+.sidebar.collapsed {
+    // position: absolute;
+    width: 60px;
+}
+
+.top-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    font-size: 24px;
+}
+
+.toggle-btn {
+    cursor: pointer;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.2s;
+}
+
+.nav-links li:hover {
+    background: #f1f1f1;
+}
+
+.nav-links li svg {
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+.nav-links li .label {
+    display: inline-block;
+}
